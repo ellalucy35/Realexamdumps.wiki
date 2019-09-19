@@ -20,3 +20,5 @@ CAS-003 Practice Questions Answers has been designed in PDF to make it easier fo
 
 ## Optional Payment Method With Quick Download 
 When you buy [CAS-003 Practice Test](https://www.realexamdumps.com/comptia-questions.html), you have many choices for payment process and you can choose the one that outfits you the most. You can even use crypto currency for payment. You can have instant access with a tiny amount and can ace your exam at the first attempt. If you still want to be sure by yourself then you should check out free demo version from RealExamDumps.com. It is a simple downloading process and will not take much time. If you have any further queries, must contact us at info@realexamdumps.com.
+
+![](http://files.groupspaces.com/Realexamdumps/files/2323588/GpETcQxeeRki1WqSMzG2/CompTIA.jpg?view&size=a600)
